@@ -1,0 +1,5 @@
+{
+  "name": "羊了个羊 (AI版)",
+  "description": "一款类似‘羊了个羊’的超上瘾消除游戏。匹配3个相同方块即可消除。包含AI生成的趣味点评。",
+  "requestFramePermissions": []
+}
